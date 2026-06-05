@@ -20,6 +20,8 @@ mercado de trabalho.
 Foi escolhido por ser o módulo base do sistema: sem um parceiro cadastrado não é
 possível registrar histórico (RF02), contratos (RF03) ou vagas (RF04).
 
+<img width="1007" height="603" alt="image" src="https://github.com/user-attachments/assets/70a88a28-2dde-4d3e-b61c-d18f65c6045f" />
+
 ---
 
 ## Requisitos atendidos pelo protótipo
