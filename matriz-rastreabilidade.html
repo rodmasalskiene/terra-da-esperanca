@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Matriz de Rastreabilidade – Terra da Esperança</title>
+<style>
+  body { font-family: Arial, sans-serif; font-size: 13px; color: #222; margin: 2rem; }
+  h1 { font-size: 18px; font-weight: 600; margin-bottom: 4px; }
+  p  { color: #666; margin-bottom: 1.5rem; font-size: 12px; }
+  table { width: 100%; border-collapse: collapse; }
+  th { background: #1a4170; color: #fff; padding: 9px 12px; text-align: left; font-weight: 600; }
+  td { padding: 8px 12px; border-bottom: 1px solid #e0e0e0; vertical-align: top; }
+  tr:nth-child(even) td { background: #f5f7fa; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 11px; font-weight: 600; }
+  .imp  { background: #dbeafe; color: #1e40af; }
+  .ess  { background: #dcfce7; color: #166534; }
+  .plan { background: #fef9c3; color: #854d0e; }
+  .impl { background: #dcfce7; color: #166534; }
+</style>
+</head>
+<body>
+<h1>Matriz de Rastreabilidade — Terra da Esperança</h1>
+<p>Vínculo entre requisitos funcionais, casos de uso, módulos/telas e artefatos de implementação.</p>
+<table>
+  <thead>
+    <tr>
+      <th>Requisito</th>
+      <th>Funcionalidade / Caso de uso</th>
+      <th>Tela / Módulo</th>
+      <th>Classes / Arquivos / Tabelas</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>RF01</strong> – Cadastrar Empresa Parceira</td>
+      <td>Cadastro de parceiro com validação de CNPJ (RN02, RN03) e detecção de duplicidade (FA01)</td>
+      <td>Tela de Cadastro de Parceiro</td>
+      <td>
+        <code>Parceiro.java</code>,
+        <code>ParceiroService.java</code>,
+        <code>ParceiroController.java</code>,
+        <code>ParceiroRepository.java</code>,
+        <code>CnpjDuplicadoException.java</code>,
+        <code>CnpjInvalidoException.java</code>,
+        <code>CadastroParceiro.jsx</code>,
+        tabela <code>parceiro</code>
+      </td>
+      <td><span class="badge impl">Implementado</span></td>
+    </tr>
+    <tr>
+      <td><strong>RF02</strong> – Registrar Histórico de Relacionamento</td>
+      <td>Registro de interações com empresa (reunião, visita, acordo) vinculado a usuário; inativação lógica</td>
+      <td>Aba "Histórico" no perfil da empresa</td>
+      <td>
+        <code>HistoricoRelacionamento.java</code> (planejado),
+        <code>HistoricoService.java</code> (planejado),
+        tabela <code>historico_relacionamento</code>
+      </td>
+      <td><span class="badge plan">Planejado</span></td>
+    </tr>
+    <tr>
+      <td><strong>RF03</strong> – Gerenciar Contratos de Parceria</td>
+      <td>Upload de documentos, controle de vigência (ativo/vencido/a vencer), exclusão lógica</td>
+      <td>Aba "Contratos" no perfil da empresa</td>
+      <td>
+        <code>Contrato.java</code> (planejado),
+        <code>ContratoService.java</code> (planejado),
+        tabela <code>contrato</code>
+      </td>
+      <td><span class="badge plan">Planejado</span></td>
+    </tr>
+    <tr>
+      <td><strong>RF04</strong> – Cadastrar Vaga de Trabalho</td>
+      <td>Registro de vaga vinculada a empresa com PCD, remuneração e requisitos</td>
+      <td>Tela de Nova Vaga (ligada ao perfil da empresa)</td>
+      <td>
+        <code>Vaga.java</code> (planejado),
+        <code>VagaService.java</code> (planejado),
+        tabela <code>vaga</code>
+      </td>
+      <td><span class="badge plan">Planejado</span></td>
+    </tr>
+    <tr>
+      <td><strong>RF05</strong> – Associar Competências à Vaga</td>
+      <td>Vinculação de tags de competências a vagas; adição de novas competências; prevenção de duplicidade</td>
+      <td>Seção "Competências" no cadastro de vaga</td>
+      <td>
+        <code>Competencia.java</code> (planejado),
+        <code>VagaCompetenciaService.java</code> (planejado),
+        tabelas <code>competencia</code>, <code>vaga_competencia</code>
+      </td>
+      <td><span class="badge plan">Planejado</span></td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>
